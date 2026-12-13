@@ -1,0 +1,72 @@
+Git >> Version control
+
+    v1
+    v2
+    v3
+new v4
+
+>> It is distributed on cloud
+>> Collabration
+>> Tracking changes
+>> Recovery
+
+
+.>Git: Git is a free and open-source Version Control System (VCS).
+It helps developers track changes in their code and maintain different versions of a project.
+
+Example:
+
+Suppose you are creating a website.
+- Day 1: You create a homepage.
+- Day 2: You add a login page.
+- Day 3: You add a shopping cart.
+- Day 4: You accidentally delete some code.
+With Git, you can go back to an earlier version of your project.
+
+Main features of Git:
+- Tracks code changes.
+- Saves different versions of a project.
+- Helps restore previous code.
+- Supports working with branches.
+- Allows multiple developers to work on the same project.
+
+.> GitHub :- GitHub is an online platform where developers store, manage, and share their Git repositories.
+It makes collaboration with other developers easier.
+
+Example:
+
+You create a website on your computer using HTML, CSS, and JavaScript.
+
+You can upload your project to GitHub so that:
+- Other developers can see your code.
+- You can access your project from anywhere.
+- You can collaborate with friends.
+- You can showcase projects in your portfolio.
+
+https://git-scm.com/downloads
+
+GitHub
+BitBucket
+GitLabs
+GitPod
+
+>> For 1st time need to configure github in our System
+git config --global user.name "Ayanmahedi07"
+git config --global user.email "ayankawantwala@gmail.com"
+
+git config --global color.ui auto
+
+
+Mandatory commands:
+>> git init
+>> git remote add origin https://github.com/Ayanmahedi07/GitDemo1.git
+
+
+git pull origin main
+git status
+
+
+git add .
+git status
+git commit -m "Commit Message"
+git push

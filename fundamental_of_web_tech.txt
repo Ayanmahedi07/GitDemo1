@@ -1,0 +1,119 @@
+.> what is MEAN
+
+>> M:- MongoDB (database)
+>> E:- Expressjs (backend)
+>> A:- Angular (frontend)
+>> N:- Nodejs (backend)
+
+three pillars:
+1> html (hypertext markup language)
+2> css (casecading style sheet)
+3> js (java script)
+
+other Stacks
+    >>Mean, MERN, java fullstack
+
+.> Web devlopment
+-> building / developer team
+-> Testing team (Manual tester / Automated tester)
+-> Hosting team (DevOps team)
+-> Maintenance team / Support team
+
+.>SDLC (Software devlopment lifecycle):
+    >> waterfall model
+    >> agile model
+    >> spiral model
+    >> iterative model
+    >> incremental model
+    >> V model
+    >> RAD(Rapid application development model)
+    >> prototype model
+
+
+.>URL (unifrom resource locator):
+    https://www.instagram.com/
+    https://education.rohanAcademy.edu/fullstack
+
+    https: Protocol
+    rohanacademy: Server / Domain name
+    education: sub-domain
+    .edu: TLD(Top level domain)
+    fullstack: Path / Location
+
+Prortocol:
+    >> Set of rules / instructions    
+        http : Hyper text transfer Protocol
+        https : hyper text transfer Protocol secure
+        tcp : Transmission control Protocol
+        udp : User datagram Protocol
+        smtp :  simple mail transfer Protocol
+        ftp : File transfer Protocol
+
+        ip : Internet Protocol (IPv4 / IPv6): IP (Internet Protocol) Address
+        is a unique address given to a device connected to a network or the Internet. EX:- Mobile, laptop, computer, wifi router, Server
+
+        Http: It allows browsers and servers to exchange information.
+        .It does not encrypt the data during transmission.
+        .Someone who intercepts the connection may be able to read the information.
+        Ex> http://example.com
+
+        Https: It allows browsers and servers to exchange information securely.
+        It uses encryption to protect data.
+        It uses TLS (Transport Layer Security).
+        It helps protect passwords, payment details, and personal information while travelling across the network.
+        Ex> Client/ Web page --------(Uname & Upassword)-------------------------> Instagram Server
+
+SSl (Secure socket layer): SSL (Secure Sockets Layer) is a security technology that protects information sent between a web browser and a website.
+In simple words: SSL helps keep your information private when you use a website.
+
+
+.> Server / Domain : 
+    >> A server is a computer that stores information, websites, or applications and provides them to other computers when requested.
+    In simple words: A server is like a shop that keeps products and gives them to customers when they ask.
+
+    For example, when you open YouTube:
+    You open YouTube on your mobile.
+    Your mobile sends a request to YouTube's server.
+    The server processes your request.
+    The server sends videos and other information to your mobile.
+
+Domain: A domain name is the human-readable name of a website that people type into a browser to visit it.
+In simple words: A domain is like the name or address of a shop.
+ 
+
+Sub-domain name:
+    >> gMeet
+    >> gMaps
+    >> Gmail
+    >> gDrive
+    >> gFile
+    >> gChrome
+    >> gPay
+
+
+TLD(top level domain): TLD (Top-Level Domain) is the last part of a domain name that comes after the final dot (.).
+In simple words: TLD is the ending of a website's domain name.
+
+ex> Amazon.in (india)
+    Amazon.com (comercial)
+    Amazon.edu (education)
+    Amazon.org (organization)
+    Amazon.uk (united kingdon)
+
+
+Offline editor:
+    >> Notepad
+    >> Notepad++
+    >> Sublime
+    >> open Brackets
+    >> VS code
+
+Online editor:
+    >> CodeSpace
+    >> CodeSandbox
+
+
+
+
+
+
